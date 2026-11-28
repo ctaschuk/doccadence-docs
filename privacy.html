@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy | DocCadence for Confluence Cloud</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header>
+    <nav class="nav">
+      <a class="brand" href="./index.html">
+        <img src="./logo.svg" alt="DocCadence logo" width="28" height="28" />
+        <span>DocCadence</span>
+      </a>
+      <div class="nav-links">
+        <a href="./index.html">Documentation</a>
+        <a class="active" href="./privacy.html">Privacy Policy</a>
+        <a href="./eula.html">EULA &amp; Terms</a>
+        <a href="./dpa.html">Security &amp; DPA</a>
+        <a href="./support.html">Support</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="card">
+      <span class="badge">Effective Date: November 28, 2026</span>
+      <h1>DocCadence Privacy Policy</h1>
+      <p>
+        DocCadence ("the App") is developed and operated as an Atlassian Forge Cloud application. This policy describes how the App handles customer data inside Atlassian Confluence Cloud.
+      </p>
+
+      <h2>1. Zero External Egress Architecture (Runs on Atlassian)</h2>
+      <p>
+        DocCadence runs exclusively on Atlassian-hosted Forge compute and Forge Key-Value Store (<code>storage:app</code>). The App maintains no external backend servers, no third-party analytics trackers, and no outbound network permissions (<code>permissions.external</code> is omitted from the app manifest). Uploaded policy documents are saved natively inside your Confluence site as Confluence page attachments.
+      </p>
+
+      <h2>2. Data Stored &amp; Processed</h2>
+      <ul>
+        <li><strong>Configuration &amp; Compliance Records (Stored in Atlassian Forge Storage):</strong> Review policy definitions, Confluence page IDs, page titles, space keys, Confluence version numbers, DocCadence revision counters, submission summaries, SHA-256 content/attachment digests, audit trail timestamps, and Atlassian <code>accountId</code> identifiers of submitters, approvers, and editors.</li>
+        <li><strong>Display Names (Fetched On Demand, Not Persisted):</strong> Human display names for audit exports and UI badges are resolved dynamically from Confluence Cloud APIs during an active user request and are not permanently stored in Forge storage.</li>
+        <li><strong>Email &amp; Sensitive Personal Data:</strong> DocCadence does not collect email addresses, passwords, payment details, or external telemetry. Billing is processed solely through Atlassian Marketplace (<code>Paid via Atlassian</code>).</li>
+      </ul>
+
+      <h2>3. Third-Party Subprocessors</h2>
+      <p>
+        No third-party subprocessors receive customer data from DocCadence. All compute, storage, and data residency controls are provided strictly by Atlassian Pty Ltd under your Atlassian Cloud customer agreement.
+      </p>
+
+      <h2>4. Retention &amp; GDPR Right to Erasure</h2>
+      <p>
+        All app data resides within your tenant-isolated Forge storage partition and is automatically isolated per Confluence site. Removing a policy deletes that policy record; uninstalling DocCadence from your Atlassian site causes Atlassian to deprovision the site's Forge storage according to Atlassian's Forge lifecycle rules. For privacy inquiries or erasure requests, contact <a href="mailto:ctaschuk2@gmail.com">ctaschuk2@gmail.com</a>.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    DocCadence Privacy Policy | Contact: ctaschuk2@gmail.com
+  </footer>
+</body>
+</html>

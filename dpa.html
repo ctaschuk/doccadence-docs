@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Security &amp; Data Processing Addendum | DocCadence</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header>
+    <nav class="nav">
+      <a class="brand" href="./index.html">
+        <img src="./logo.svg" alt="DocCadence logo" width="28" height="28" />
+        <span>DocCadence</span>
+      </a>
+      <div class="nav-links">
+        <a href="./index.html">Documentation</a>
+        <a href="./privacy.html">Privacy Policy</a>
+        <a href="./eula.html">EULA &amp; Terms</a>
+        <a class="active" href="./dpa.html">Security &amp; DPA</a>
+        <a href="./support.html">Support</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="card">
+      <span class="badge">Runs on Atlassian | Zero External Egress</span>
+      <h1>Security Overview &amp; Data Processing Addendum (DPA)</h1>
+      <p>
+        DocCadence is architected specifically for regulated ISO-9001, SOC 2, and security-conscious Confluence Cloud customers requiring strict data-residency containment.
+      </p>
+
+      <h2>Architectural Guarantees</h2>
+      <ul>
+        <li><strong>No External Compute or Storage:</strong> All serverless functions, background indexing queues, UI frames, and compliance metadata execute strictly on Atlassian-managed Forge infrastructure.</li>
+        <li><strong>No External App/User Token Egress Scopes:</strong> The App does not request <code>read:app-system-token</code>, <code>read:app-user-token</code>, or any external <code>fetch</code> domains.</li>
+        <li><strong>Data Residency Alignment:</strong> Because all persisted records live in Atlassian Forge Storage (<code>storage:app</code>) and uploaded policy files live as native Confluence attachments, data residency aligns automatically with the host Confluence Cloud site's pinned region.</li>
+        <li><strong>Role-Based &amp; Segregation Controls:</strong> Global policy edits require Confluence Site Administrator permissions; single-space policies require Site or Space Administrator rights; approvals support explicit designated reviewer lists and blocking self-approval by the latest page editor.</li>
+      </ul>
+
+      <h2>DPA Summary</h2>
+      <p>
+        Where Customer processes personal data subject to GDPR, UK GDPR, or Canadian PIPEDA within DocCadence (limited to Confluence Atlassian <code>accountId</code> audit records and transient display names), Licensor acts as a Data Processor processing data solely on Customer's documented instructions via the App inside Atlassian Cloud, with zero subprocessor transfers outside Atlassian Cloud. Executed DPA requests may be sent to <a href="mailto:ctaschuk2@gmail.com">ctaschuk2@gmail.com</a>.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    DocCadence Security &amp; DPA | Contact: ctaschuk2@gmail.com
+  </footer>
+</body>
+</html>
